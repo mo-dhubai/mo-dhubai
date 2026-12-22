@@ -91,11 +91,10 @@ I'm a Computer Science student at **Vrije Universiteit Amsterdam** who has worke
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3><a href="https://github.com/mo-dhubai/Ultrasonic-Ambient_LED-Auto_Line_Navigation-Arduino-">Ultrasonic Autopilot</a></h3>
-      <p>Arduino smart-systems lab: ultrasonic obstacle sensing, ambient-light reactive LEDs and automatic line navigation.</p>
+      <h3><a href="https://github.com/mo-dhubai/meeting-pipeline">Meeting Note Taking Pipline</a></h3>
+      <p>Built an automated pipeline that turns any meeting recordings into structured notes with decisions and next steps.</p>
       <p>
-        <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-        <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" />
+        <img src="https://img.shields.io/badge/Python-00599C?style=flat-square&logo=python&logoColor=yellow" />
       </p>
     </td>
   </tr>
