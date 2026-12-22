@@ -39,7 +39,7 @@ I'm a Computer Science student at **Vrije Universiteit Amsterdam** who has worke
 | Area | Tools |
 |---|---|
 | **Languages** | C · C++ · Python · Scala · Java · Go · MATLAB · Assembly · HTML/CSS/JavaScript |
-| **Embedded & robotics** | Arduino Nano 33 IoT · BLE · ultrasonic sensors · PID control |
+| **Embedded & robotics** | Arduino Nano 33 IoT · BLE · ultrasonic sensors · PD control |
 | **Data & knowledge** | Jupyter · pandas · matplotlib · RDF/OWL · SPARQL · GraphDB · Wikidata |
 | **Networking** | TCP/UDP sockets · Wireshark · peer-to-peer architecture · pygame |
 | **AI / ML** | HOG + SVM face verification · LLM API integration · MCP servers |
