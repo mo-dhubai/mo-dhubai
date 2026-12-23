@@ -91,7 +91,7 @@ I'm a Computer Science student at **Vrije Universiteit Amsterdam** who has worke
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3><a href="https://github.com/mo-dhubai/meeting-pipeline">Meeting Note Taking Pipline</a></h3>
+      <h3><a href="https://github.com/mo-dhubai/meeting-pipeline">Note Taking Pipline</a></h3>
       <p>Built an automated pipeline that turns any meeting recordings into structured notes with decisions and next steps.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-00599C?style=flat-square&logo=python&logoColor=yellow" />
