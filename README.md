@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/mo-dhubai">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2C9AB7&center=true&vCenter=true&width=600&lines=From+bits+and+registers+to+knowledge+graphs;Robotics+%E2%80%A2+Networking+%E2%80%A2+Functional+Programming;Build+Accelerate+Automate%2C+talk+and+reason" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2C9AB7&center=true&vCenter=true&width=600&lines=From+bits+and+registers+to+knowledge+graphs;Robotics+%E2%80%A2+Networking+%E2%80%A2+Functional+Programming;Build+%E2%80%A2+Accelerate+%E2%80%A2+Automate" alt="Typing SVG" />
   </a>
 </p>
 
