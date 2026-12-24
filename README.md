@@ -18,7 +18,8 @@
 
 ## 👋 About me
 
-I'm a Computer Science student at **Vrije Universiteit Amsterdam** who has worked across the whole stack, from assembly and operating systems up to functional programming, knowledge graphs and AI.
+I'm a Computer Science student at **Vrije Universiteit Amsterdam** who has worked across the whole stack, from assembly and operating systems up to functional programming, knowledge graphs, and AI. [Visit my personal website](https://mohamedaldhubai.com)
+
 
 ---
 
